@@ -14,7 +14,8 @@
 [![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?logo=mongodb&logoColor=fff)](#)
 
 ## Projects
-1. [ShopAssist](https://github.com/muditmehta07/ShopAssist)
+1. [UR3 Fault Detection](https://github.com/muditmehta07/ELG5255-Project)
+2. [Autonomous Shopper Assistance System](https://github.com/muditmehta07/ShopAssist)
    
 ## Open-Source Contributions
 1. [Universal Wayland Session Manager](https://github.com/Vladimir-csp/uwsm)
