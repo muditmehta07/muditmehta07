@@ -15,7 +15,6 @@
 
 ## Projects
 1. [ShopAssist](https://github.com/muditmehta07/ShopAssist)
-2. [Software Installation Agent](https://github.com/muditmehta07/software-installation-agent)
    
 ## Open-Source Contributions
 1. [Universal Wayland Session Manager](https://github.com/Vladimir-csp/uwsm)
